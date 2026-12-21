@@ -532,8 +532,8 @@ async function streakCard(theme) {
   const sx = 900;
   const lines = [
     { big: fmt(data.calendar.total), label: 'contributions this year', sub: '' },
-    { big: `${current.len} days`, label: 'current streak', sub: current.len ? `${shortDate(current.start)} - ${shortDate(current.end)}` : 'start one today' },
-    { big: `${longest.len} days`, label: 'longest streak', sub: longest.len ? `${shortDate(longest.start)} - ${shortDate(longest.end)}` : '' },
+    { big: `${current.len} ${current.len === 1 ? 'day' : 'days'}`, label: 'current streak', sub: current.len ? `${shortDate(current.start)} - ${shortDate(current.end)}` : 'start one today' },
+    { big: `${longest.len} ${longest.len === 1 ? 'day' : 'days'}`, label: 'longest streak', sub: longest.len ? `${shortDate(longest.start)} - ${shortDate(longest.end)}` : '' },
   ];
   lines.forEach((l, i) => {
     const y = 104 + i * 62;
