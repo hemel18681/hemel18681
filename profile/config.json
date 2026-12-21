@@ -150,6 +150,11 @@
       "icon": "github"
     },
     {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/hemel18681/",
+      "icon": "line:linkedin"
+    },
+    {
       "label": "X",
       "url": "https://twitter.com/hemel18681_",
       "icon": "x"
