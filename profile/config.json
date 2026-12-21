@@ -1,0 +1,191 @@
+{
+  "username": "hemel18681",
+  "headerName": "HEMEL",
+  "fullName": "Asif Uddin Ahmed Hemel",
+  "role": "Senior full stack engineer · Node.js, NestJS, AWS",
+  "location": "Dhaka, Bangladesh",
+  "photo": {
+    "file": "avatar.jpg",
+    "grid": 64,
+    "background": "keep"
+  },
+  "about": [
+    {
+      "message": "moving my career into AI, learning LLMs and agents",
+      "date": "now"
+    },
+    {
+      "message": "open to freelance work on Upwork and Fiverr",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "building Node.js and NestJS services on AWS at Enosis",
+      "date": "present"
+    },
+    {
+      "message": "published a paper at IWFCV 2022",
+      "date": "2022"
+    },
+    {
+      "message": "init: first job, .NET at ImplevistaBD",
+      "date": "Jul 2021"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "NestJS",
+      "icon": "nestjs"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "AWS",
+      "icon": "line:aws"
+    },
+    {
+      "name": "ECS",
+      "icon": "line:ecs"
+    },
+    {
+      "name": "API Gateway",
+      "icon": "line:apigateway"
+    },
+    {
+      "name": "SQS",
+      "icon": "line:sqs"
+    },
+    {
+      "name": "SNS",
+      "icon": "line:sns"
+    },
+    {
+      "name": "Lambda",
+      "icon": "line:lambda"
+    },
+    {
+      "name": "S3",
+      "icon": "line:s3"
+    },
+    {
+      "name": "Angular",
+      "icon": "angular"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    }
+  ],
+  "projects": [
+    {
+      "name": "my-portfolio-website",
+      "url": "https://github.com/hemel18681/my-portfolio-website",
+      "description": "My portfolio site, with a 3D lanyard and Gemini-powered AI tools.",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "Three.js",
+        "Gemini"
+      ]
+    },
+    {
+      "name": "expense-tracker-mobile-portfolio",
+      "url": "https://github.com/hemel18681/expense-tracker-mobile-portfolio",
+      "description": "Case-study site for my local-first Android expense tracker app.",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "Tailwind",
+        "Vercel"
+      ]
+    },
+    {
+      "name": "fake-mail-generator-mern",
+      "url": "https://github.com/hemel18681/fake-mail-generator-mern",
+      "description": "Makes throwaway email addresses and shows the mail they receive.",
+      "language": "JavaScript",
+      "tags": [
+        "MongoDB",
+        "Express",
+        "React"
+      ]
+    },
+    {
+      "name": "Facial_Emotion_Recognition_OpenCV_Python",
+      "url": "https://github.com/hemel18681/Facial_Emotion_Recognition_OpenCV_Python",
+      "description": "Recognises facial emotions with OpenCV and PyTorch.",
+      "language": "Python",
+      "tags": [
+        "OpenCV",
+        "PyTorch",
+        "Vision"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/hemel18681",
+      "icon": "github"
+    },
+    {
+      "label": "X",
+      "url": "https://twitter.com/hemel18681_",
+      "icon": "x"
+    },
+    {
+      "label": "Website",
+      "url": "https://hemel18681.netlify.app/",
+      "icon": "line:globe"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}
