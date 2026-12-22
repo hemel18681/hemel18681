@@ -101,6 +101,6 @@ text{font-family:JBM,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 <rect x="769.6" y="77" width="12" height="12" rx="2.5" fill="#FF5A5E" class="a pop t255"/>
 <text x="794.6" y="88" class="s b a fade t260" fill="#FBF3EC">100%</text>
 <text x="40" y="126" class="b a rise t300" fill="#FBF3EC">Everything up-to-date</text>
-<text x="1240" y="126" text-anchor="end" class="s a fade t320" fill="#A98F8B">cards updated Dec 21, 2026</text>
+<text x="1240" y="126" text-anchor="end" class="s a fade t320" fill="#A98F8B">cards updated Dec 22, 2026</text>
 
 </svg>
