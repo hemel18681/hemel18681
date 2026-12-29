@@ -400,6 +400,7 @@ text{font-family:JBM,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 <rect x="805" y="186" width="12" height="12" rx="2.5" fill="#F1E2DD" class="a pop t132"/>
 <rect x="820" y="96" width="12" height="12" rx="2.5" fill="#F1E2DD" class="a pop t134"/>
 <rect x="820" y="111" width="12" height="12" rx="2.5" fill="#F7C6BF" class="a pop t134"/>
+<rect x="820" y="126" width="12" height="12" rx="2.5" fill="#F1E2DD" class="a pop t134"/>
 <rect x="744" y="95" width="14" height="14" rx="3" fill="#E1141A" stroke="#1E0B0C" stroke-opacity=".35" class="a pop t170"/>
 <rect x="744" y="110" width="14" height="14" rx="3" fill="#E1141A" stroke="#1E0B0C" stroke-opacity=".35" class="a pop t178"/>
 <rect x="744" y="125" width="14" height="14" rx="3" fill="#E1141A" stroke="#1E0B0C" stroke-opacity=".35" class="a pop t186"/>
